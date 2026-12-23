@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 
 # Check that all exported symbols use the nettle prefix.
 
